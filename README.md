@@ -1,16 +1,65 @@
-# React + Vite
+# LunaBeauty – Luxury Beauty Salon Website
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+A modern, elegant and responsive beauty salon website developed with React.js.
 
-Currently, two official plugins are available:
+## About the Project
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+LunaBeauty is a luxury beauty salon website designed to provide visitors with an elegant online experience. Users can explore beauty services, view service details and request appointments.
 
-## React Compiler
+## Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Modern and responsive design
+- Elegant luxury-inspired interface
+- Beauty service categories
+- Detailed service pages
+- Appointment request form
+- WhatsApp contact integration
+- Mobile-friendly layout
 
-## Expanding the Oxlint configuration
+## Services
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+- Skin Care
+- Professional Makeup
+- Manicure & Pedicure
+- Laser Hair Removal
+- Hair Care
+
+## Technologies Used
+
+- React.js
+- JavaScript
+- HTML5
+- CSS3
+- Vite
+
+## Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/eminekurt8988/LunaBeauty.git
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the project:
+
+```bash
+npm run dev
+```
+
+## Developer
+
+**Emine Kurt**  
+Software Engineering Graduate
+
+GitHub: [eminekurt8988](https://github.com/eminekurt8988)
+
+---
+
+Developed with passion for beauty, design and technology.
+
